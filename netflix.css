@@ -1,0 +1,240 @@
+
+body {
+  background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url("./photos/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.navbar {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.netlogo {
+  height: 40px;  
+  width: auto;
+}
+
+.btn-transparent {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.btn-transparent:hover {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.main {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.main h1 {
+  font-size: 54px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.main h4 {
+  font-size: 24px;
+  margin-top: 16px;
+}
+
+.main p {
+  padding-top: 16px;
+  margin-bottom: 0px;
+}
+
+.input-group input {
+  padding: 18px;
+  font-size: 18px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.4); 
+  color: white;
+}
+
+.input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.btn-danger {
+  background-color: #e50914;
+  border-color: #e50914;
+  font-weight: 600;
+}
+
+.btn-danger:hover {
+  background-color: #f40612;
+  border-color: #f40612;
+}
+.trending {
+  background-color: #000;
+}
+
+.trending h2 {
+  font-size: 29px;
+}
+
+.trending .card {
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.trending .card:hover {
+  transform: scale(1.05);
+}
+
+.trending img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.reasons {
+  background-color: #000;
+}
+
+.reasons h2 {
+  font-size: 29px;
+}
+
+.reason-card {
+  border-radius: 10px;
+  background-color: #303030;
+  transition: transform 0.3s;
+}
+
+.reason-card:hover {
+  transform: translateY(-5px);
+}
+
+.faq-section h2 {
+  font-size: 32px;
+  text-align: left;
+}
+
+.accordion-button {
+  font-size: 19px;
+  background-color: #303030;
+  color: #fff ;
+  border: none;
+  box-shadow: none;
+}
+
+.accordion-button::after {
+  filter: invert(1);
+}
+
+.accordion-body {
+  background-color: #303030;
+  color: #fff;
+  font-size: 16px;
+  border-top: 1px solid #000;
+}
+.accordion-button:not(.collapsed) {
+background-color: #303030;
+color:#fff;
+box-shadow: none;
+}
+
+.ready-to-watch {
+  background-color: black;
+  padding: 50px 20px;
+}
+
+.ready-to-watch p {
+  font-size: 19px;
+  color: white;
+}
+
+.ready-to-watch .input-group {
+  max-width: 650px;
+  margin: 20px auto 0;
+  gap: 8px;
+}
+
+.ready-to-watch .form-control {
+  padding: 18px;
+  font-size: 18px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+}
+
+.ready-to-watch .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.ready-to-watch .btn-danger {
+  background-color: #e50914;
+  border-color: #e50914;
+  font-weight: 600;
+  padding: 0 25px;
+}
+
+.ready-to-watch .btn-danger:hover {
+  background-color: #f40612;
+  border-color: #f40612;
+}
+
+.footer {
+  background-color: black;
+  color: #999;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #999;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer .call {
+  margin-bottom: 20px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer .lang-select {
+  margin: 20px 0;
+}
+
+.footer select {
+  background-color: black;
+  color: #999;
+  border: 1px solid #333;
+  padding: 6px 12px;
+  border-radius: 3px;
+}
+
+.footer .country {
+  margin-top: 10px;
+  font-size: 14px;
+}
